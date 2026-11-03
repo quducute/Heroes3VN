@@ -1,0 +1,3 @@
+web/public/google*.html
+**/package-lock.json
+**/uniwind-types.d.ts
